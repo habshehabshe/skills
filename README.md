@@ -1,4 +1,4 @@
-# techne
+# skills
 
 Six [OpenCode](https://opencode.ai) skills for studying: generating assessments,
 diagnosing mistakes, building study material, planning time, and explaining
@@ -24,7 +24,7 @@ host context decides the names and locations of the containers.
 Clone, then point OpenCode's global config at the directory:
 
 ```sh
-git clone <this-repo> ~/Git/techne
+git clone git@github.com:habshehabshe/skills.git ~/Git/skills
 ```
 
 `~/.config/opencode/opencode.json`:
@@ -32,7 +32,7 @@ git clone <this-repo> ~/Git/techne
 ```jsonc
 {
   "$schema": "https://opencode.ai/config.json",
-  "skills": ["~/Git/techne"]
+  "skills": ["~/Git/skills"]
 }
 ```
 
